@@ -1,5 +1,7 @@
 # OpenHover
 ## The open-source hoverboard platform, for scientific use
+<p class="center"><img src="https://github.com/dinospiller/openHover/blob/master/DOC/images/fig_rider_dino.png" width="480"></p>
+
 This project is a completely-working opensource hoverboard. It is built-up upon other open-source projects and its scope is to permit to students, researchers or even hobbysts to use,test or improve it.
 This project infact is fully open in hardware, software and physic theory, performed with rigorous approach.
 
